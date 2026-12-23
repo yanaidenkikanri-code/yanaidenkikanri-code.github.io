@@ -245,6 +245,22 @@ footer{background:var(--text);padding:32px 40px;display:flex;align-items:center;
 #column a:hover .col-thumb .col-bg{transform:scale(1.05);}
 .col-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,39,68,.55) 0%,rgba(26,39,68,0) 42%);}
 .col-tag{position:absolute;left:12px;top:11px;z-index:2;background:#f0a500;color:#1a2744;font-size:.72rem;font-weight:700;padding:3px 11px;border-radius:11px;line-height:1.7;box-shadow:0 2px 8px rgba(0,0,0,.3);}
+/* スマホ：コラムは小さい画像を左、文章を右に並べる */
+@media(max-width:640px){
+  #column{padding:44px 16px !important;}
+  #column > div > div:first-child{margin-bottom:22px !important;}
+  #column > div > div:last-child{grid-template-columns:1fr !important;gap:12px !important;}
+  #column h2{font-size:1.3rem !important;margin-bottom:0 !important;}
+  #column a{display:flex !important;align-items:stretch;}
+  #column .col-thumb{flex:0 0 112px;aspect-ratio:auto;min-height:100px;}
+  #column .col-thumb img{position:absolute;inset:0;}
+  #column a[href*="column_4"] .col-thumb img{object-position:22% 50%;}
+  #column a[href*="column_5"] .col-thumb img{object-position:6% 50%;}
+  #column .col-tag{left:6px;top:6px;font-size:.6rem;padding:1px 7px;box-shadow:none;white-space:nowrap;}
+  #column a > div:last-child{flex:1;min-width:0;padding:12px 14px !important;}
+  #column a h3{font-size:.95rem !important;line-height:1.45 !important;margin-bottom:4px !important;}
+  #column a p{font-size:.8rem !important;line-height:1.55 !important;margin-bottom:6px !important;}
+}
 
 /* RESPONSIVE */
 @media(max-width:768px){
@@ -329,6 +345,105 @@ footer{background:var(--text);padding:32px 40px;display:flex;align-items:center;
   .hero-visual img{animation:none;}
   .fade-in{opacity:1;transform:none;transition:none;}
 }
+/* ===== スマホだけ：全体を短くまとめる（ここから） ===== */
+@media(max-width:640px){
+  section{padding:40px 16px;}
+  .section-head{margin-bottom:22px;}
+  .section-label{font-size:11.5px;padding:3px 13px;margin-bottom:8px;}
+  .section-subtitle{font-size:14.5px;margin-top:8px;line-height:1.7;}
+  /* 表紙 */
+  .hero{padding:0;}
+  .hero-visual img{aspect-ratio:16/9;}
+  .hero-band{padding:26px 16px 28px;}
+  .hero-inner{padding:0;}
+  .hero-badge{margin-bottom:14px;}
+  .hero h1{margin-bottom:12px;}
+  .hero-lead{line-height:1.8;margin-bottom:20px;}
+  .hero-buttons{gap:10px;}
+  .btn-primary,.btn-secondary{padding:12px 20px;}
+  .area-strip{padding:10px 16px;font-size:13px;line-height:1.6;gap:2px 8px;}
+  /* 切り替え */
+  .switch-appeal{padding:30px 16px;}
+  .switch-label{margin-bottom:12px;}
+  .switch-title{font-size:clamp(15.5px,4.5vw,21px);margin-bottom:10px;}
+  .switch-desc{font-size:14.5px;line-height:1.8;margin-bottom:18px;}
+  .switch-cards{gap:8px;}
+  .switch-card{display:grid;grid-template-columns:34px 1fr;column-gap:10px;padding:12px 14px;}
+  .switch-card-icon{grid-row:span 2;font-size:24px;line-height:1.3;margin:0;}
+  .switch-card-title{font-size:15.5px;line-height:1.5;margin-bottom:2px;}
+  .switch-card-desc{font-size:13.5px;line-height:1.65;}
+  .switch-cta{margin-top:18px;gap:8px;}
+  .switch-cta-btn{padding:12px 20px;font-size:15px;}
+  .switch-cta-note{font-size:13px;}
+  /* 保安管理とは */
+  .what-grid{gap:10px;}
+  .what-card{padding:16px;gap:12px;border-radius:12px;}
+  .what-icon{width:40px;height:40px;border-radius:10px;}
+  .what-icon svg{width:21px;height:21px;}
+  .what-title{font-size:16px;margin-bottom:4px;}
+  .what-desc{font-size:14px;line-height:1.75;}
+  /* 事務所紹介 */
+  .about-inner{gap:18px;}
+  .about-photo-wrap{display:grid;grid-template-columns:112px auto;grid-template-rows:1fr auto auto 1fr;column-gap:18px;justify-content:center;justify-items:start;}
+  .about-photo{grid-row:1 / 5;width:112px;height:112px;margin:0;border-width:4px;}
+  .about-photo-wrap > p{grid-column:2;grid-row:2;margin:0 0 4px !important;line-height:1.5;}
+  .about-name-tag{grid-column:2;grid-row:3;padding:4px 12px;font-size:13px;}
+  .about-name{font-size:20px;margin-bottom:8px;}
+  .about-text{font-size:14.5px;line-height:1.85;margin-bottom:10px;}
+  .about-highlight{font-size:13.5px;line-height:1.75;padding:12px 14px;margin-bottom:14px;}
+  .about-link{padding:10px 18px;font-size:14px;}
+  /* 3つの強み */
+  .strength-grid{gap:10px;}
+  .strength-card{display:grid;grid-template-columns:40px 1fr;column-gap:12px;padding:16px;text-align:left;border-radius:12px;}
+  .strength-icon-wrap{grid-row:span 2;width:40px;height:40px;border-radius:10px;margin:0;}
+  .strength-icon-wrap svg{width:21px;height:21px;}
+  .strength-title{font-size:16px;margin-bottom:4px;}
+  .strength-title br,.service-name br{display:none;}
+  .service-card:nth-child(1) .service-name br,.service-card:nth-child(5) .service-name br{display:inline;}
+  .strength-desc{font-size:14px;line-height:1.75;}
+  /* 写真の帯 */
+  .visual-band{padding:20px 16px 0;}
+  .visual-band .vb-split img{aspect-ratio:2/1;}
+  .visual-band .vb-split figcaption{padding:12px 16px 14px;}
+  .visual-band .vb-split figcaption b{font-size:16px;line-height:1.6;margin-bottom:8px;}
+  .visual-band .vb-split figcaption i{margin-bottom:8px;}
+  .visual-band .vb-split figcaption span{font-size:13px;line-height:1.7;}
+  /* サービス：写真を左、文章を右 */
+  .service-grid{gap:10px;}
+  .service-card{display:flex;align-items:stretch;border-radius:12px;}
+  .service-img{flex:0 0 104px;height:auto;min-height:104px;}
+  .service-img img{position:absolute;inset:0;}
+  .service-body{flex:1;min-width:0;padding:11px 14px 12px;}
+  .service-num-badge{font-size:11px;padding:1px 9px;margin-bottom:4px;line-height:1.7;}
+  .service-name{font-size:15.5px;line-height:1.45;margin-bottom:3px;}
+  .service-desc{font-size:13.5px;line-height:1.65;}
+  /* 携わってきた業務 */
+  .experience-grid{gap:8px;}
+  .exp-card{padding:12px 14px;gap:12px;}
+  .exp-icon{width:36px;height:36px;border-radius:8px;}
+  .exp-icon svg{width:19px;height:19px;}
+  .exp-content h4{font-size:15.5px;line-height:1.5;margin-bottom:2px;}
+  .exp-content p{font-size:13.5px;line-height:1.65;}
+  /* 資格 */
+  .license-grid{gap:0;background:var(--white);border:1px solid var(--border);border-radius:12px;overflow:hidden;}
+  .license-item{padding:8px 14px;gap:10px;font-size:14px;border:0;border-bottom:1px solid var(--border);border-radius:0;}
+  .license-item:last-child{border-bottom:0;}
+  .license-check{width:18px;height:18px;}
+  /* 料金 */
+  .price-note{font-size:14.5px;line-height:1.8;padding:14px 16px;margin-bottom:0;}
+  /* お問い合わせ */
+  .contact{padding-top:40px !important;}
+  .contact-lead{font-size:14.5px;line-height:1.8;margin-bottom:16px;}
+  .contact-methods{gap:8px;margin-bottom:18px;}
+  .contact-card{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;border-radius:10px;min-width:0;}
+  .contact-card-label{margin:0;white-space:nowrap;letter-spacing:.12em;}
+  .contact-card-value{font-size:15.5px;}
+  .contact-form-area{padding:18px 16px;}
+  .form-group{margin-bottom:12px;}
+  .form-group label{font-size:15px;margin-bottom:4px;}
+  .form-group input,.form-group textarea{padding:10px 14px;font-size:16px;}
+}
+/* ===== スマホだけ：全体を短くまとめる（ここまで） ===== */
 </style>
 
 <!-- OGP / SNS共有用 -->
@@ -692,9 +807,9 @@ footer{background:var(--text);padding:32px 40px;display:flex;align-items:center;
   <div class="experience-grid">
     <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg></div><div class="exp-content"><h4>受変電設備の保全・更新</h4><p>変圧器・高圧盤の老朽化更新工事の計画から実施まで多数経験。</p></div></div>
     <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg></div><div class="exp-content"><h4>突発トラブル対応</h4><p>停電・漏電・設備異常への迅速な対応と原因究明、再発防止策の立案。</p></div></div>
-    <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div class="exp-content"><h4>省エネ・補助金活用</h4><p>LED化・インバータ化による省エネを実施。補助金申請の経験があります。</p></div></div>
+    <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div class="exp-content"><h4>省エネ・補助金活用</h4><p>LED化・インバータ化による省エネを実施。補助金申請の経験。<br>アメリカの鉄鋼技術協会（AIST）で、工場の省エネについて発表。</p></div></div>
     <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></div><div class="exp-content"><h4>制御盤のソフト化・PLC更新</h4><p>リレー制御からPLC制御への切替え、旧式PLCの更新工事を計画・実施。</p></div></div>
-    <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11H5a2 2 0 0 0-2 2v7h18v-7a2 2 0 0 0-2-2h-4M9 11V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6M9 11h6"/></svg></div><div class="exp-content"><h4>ボイラー・コンプレッサー保全</h4><p>性能検査対応、保全管理、増設工事の計画から実施までの経験があります。</p></div></div>
+    <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11H5a2 2 0 0 0-2 2v7h18v-7a2 2 0 0 0-2-2h-4M9 11V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6M9 11h6"/></svg></div><div class="exp-content"><h4>ボイラー・コンプレッサー保全</h4><p>性能検査対応、保全管理、増設工事の計画から実施までの経験。</p></div></div>
     <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-12V5l-8-3-8 3v5c0 8 8 12 8 12z"/></svg></div><div class="exp-content"><h4>環境・法令関連業務</h4><p>ISO9000/14000内部審査対応、PCB含有機器の届出・処分対応など。</p></div></div>
     <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/></svg></div><div class="exp-content"><h4>労務・安全衛生管理</h4><p>管理職として労務管理・安全会議運営・安全衛生管理を実施。</p></div></div>
     <div class="exp-card"><div class="exp-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div class="exp-content"><h4>工場予算管理・対外折衝</h4><p>設備投資・修繕予算管理、電力・ガス契約等の対外折衝。</p></div></div>
