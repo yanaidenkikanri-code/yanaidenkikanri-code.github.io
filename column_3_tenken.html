@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <link rel="icon" href="favicon.png" type="image/png">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>月次点検・年次点検って何をするの？｜電気知識コラム｜梁井電気設備管理事務所</title>
+  <title>キュービクルの月次点検・年次点検とは？内容と停電の有無｜梁井電気設備管理事務所</title>
   <meta name="description" content="工場・ビルの電気設備に義務づけられている月次点検・年次点検（停電点検）の内容と重要性を、電気の専門家がわかりやすく解説します。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
@@ -58,6 +58,7 @@
     /* ポイントボックス */
     .point-box { background: var(--accent-light); border: 2px solid var(--accent); border-radius: 10px; padding: 20px 24px; margin: 20px 0; display: flex; gap: 14px; align-items: flex-start; }
     .point-icon { font-size: 1.6rem; flex-shrink: 0; margin-top: 2px; }
+    .section p a { color: #2563a8; }
     .point-box p { margin: 0; font-size: 0.95rem; font-weight: 500; color: var(--navy); }
 
     /* 注意ボックス */
@@ -136,27 +137,35 @@
     .related-all { margin:16px 0 0; font-size:.85rem; }
     .related-all a { color:#2563a8; font-weight:700; text-decoration:none; }
     .related-all a:hover { text-decoration:underline; }
+
+    .td-label, .tag-ok, .tag-ng, .check-list li strong { white-space: nowrap; }
+    .check-list li > strong { flex: none; }
+    @media (max-width: 600px) { .compare-table td, .compare-table th, .data-table td, .data-table th { padding: 9px 8px; } }
   </style>
   <link rel="canonical" href="https://yanaidenkikanri-code.github.io/column_3_tenken.html">
   <meta name="author" content="梁井電気設備管理事務所　代表 梁井 伸介">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="月次点検・年次点検って何をするの？｜電気知識コラム｜梁井電気設備管理事務所">
+  <meta property="og:title" content="キュービクルの月次点検・年次点検とは？内容と停電の有無｜梁井電気設備管理事務所">
   <meta property="og:description" content="工場・ビルの電気設備に義務づけられている月次点検・年次点検（停電点検）の内容と重要性を、電気の専門家がわかりやすく解説します。">
   <meta property="og:url" content="https://yanaidenkikanri-code.github.io/column_3_tenken.html">
+  <meta property="og:image" content="https://yanaidenkikanri-code.github.io/ogp.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:site_name" content="梁井電気設備管理事務所">
   <meta property="og:locale" content="ja_JP">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="月次点検・年次点検って何をするの？｜電気知識コラム｜梁井電気設備管理事務所">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="キュービクルの月次点検・年次点検とは？内容と停電の有無｜梁井電気設備管理事務所">
   <meta name="twitter:description" content="工場・ビルの電気設備に義務づけられている月次点検・年次点検（停電点検）の内容と重要性を、電気の専門家がわかりやすく解説します。">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "月次点検・年次点検って何をするの？",
+  "headline": "キュービクルの月次点検・年次点検とは？内容と停電の有無",
+  "image": "https://yanaidenkikanri-code.github.io/ogp.png",
   "description": "工場・ビルの電気設備に義務づけられている月次点検・年次点検（停電点検）の内容と重要性を、電気の専門家がわかりやすく解説します。",
   "inLanguage": "ja",
   "datePublished": "2025-06-29",
-  "dateModified": "2026-10-24",
+  "dateModified": "2026-12-26",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://yanaidenkikanri-code.github.io/column_3_tenken.html"
@@ -203,7 +212,7 @@
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "月次点検・年次点検って何をするの？",
+      "name": "キュービクルの月次点検・年次点検とは？内容と停電の有無",
       "item": "https://yanaidenkikanri-code.github.io/column_3_tenken.html"
     }
   ]
@@ -219,161 +228,78 @@
 
 <div class="hero">
   <div class="category-tag">💡 実務・費用編｜電気知識コラム</div>
-  <h1>月次点検・年次点検って何をするの？</h1>
+  <h1 style="word-break:auto-phrase;text-wrap:balance">キュービクルの月次点検・年次点検とは？<br>内容と停電の有無</h1>
   <p class="hero-sub">〜 定期点検の内容と重要性をわかりやすく解説 〜</p>
 </div>
 
 <div class="container">
 
-  <div class="toc">
-    <div class="toc-title">📋 この記事でわかること</div>
-    <ol>
-      <li><a href="#sec1">なぜ定期点検が必要なの？</a></li>
-      <li><a href="#sec2">月次点検でやること</a></li>
-      <li><a href="#sec3">年次点検（停電点検）でやること</a></li>
-      <li><a href="#sec4">点検は誰がやるの？法律上の義務</a></li>
-      <li><a href="#sec5">まとめ</a></li>
-    </ol>
+  <div class="point-box" style="margin:32px 0 28px;background:#fff">
+    <div class="point-icon">💡</div>
+    <p>定期点検は、電気設備の「健康診断」です。<strong>月次点検は電気を止めずに、年次点検は原則として停電させて</strong>行います。</p>
   </div>
 
-  <!-- セクション1 -->
   <div class="section" id="sec1">
     <div class="section-header">
       <div class="section-number">1</div>
-      <h2>なぜ定期点検が必要なの？</h2>
+      <h2>月次点検と年次点検の違い</h2>
     </div>
-    <p>工場やビルにキュービクル（高圧受電設備）を設置している事業者には、<span class="em-text">法律（電気事業法）によって定期的な点検が義務づけられています。</span></p>
-    <p>電気設備は目に見えない部分で少しずつ劣化します。絶縁が弱くなったり、接触部分がゆるんだりしていても、普段の稼働中はなかなか気づけません。そのまま放置すると、突然の停電・漏電・最悪の場合は火災につながる恐れがあります。</p>
-
-    <div class="point-box">
-      <div class="point-icon">💡</div>
-      <p><strong>ひとことで言うと——</strong><br>
-      定期点検とは、電気設備の「健康診断」です。大きなトラブルになる前に異常を見つけ、安全を保つために行います。</p>
-    </div>
-
-    <p>定期点検には<span class="em-text">「月次点検」と「年次点検」</span>の2種類があり、それぞれ頻度・内容・目的が異なります。</p>
-
+    <p>電気設備は、目に見えないところで少しずつ劣化します。放置すると停電や漏電、火災につながるため、<span class="em-text">電気事業法で定期的な点検が義務づけられています。</span></p>
     <table class="compare-table">
-      <thead>
-        <tr>
-          <th>種類</th>
-          <th>頻度</th>
-          <th>設備の状態</th>
-          <th>おもな目的</th>
-        </tr>
-      </thead>
+      <thead><tr><th>種類</th><th>頻度</th><th>停電</th><th>目的</th></tr></thead>
       <tbody>
-        <tr>
-          <td class="td-label">月次点検</td>
-          <td>毎月1回</td>
-          <td>通電したまま（停電なし）</td>
-          <td>異常の早期発見</td>
-        </tr>
-        <tr>
-          <td class="td-label">年次点検</td>
-          <td>年1回</td>
-          <td>停電して実施</td>
-          <td>精密な測定・清掃・整備</td>
-        </tr>
+        <tr><td class="td-label">月次点検</td><td>毎月1回が基本</td><td>なし</td><td>異常の早期発見</td></tr>
+        <tr><td class="td-label">年次点検</td><td>年1回</td><td>原則あり</td><td>精密な測定・清掃</td></tr>
       </tbody>
     </table>
   </div>
 
-  <!-- セクション2 -->
   <div class="section" id="sec2">
     <div class="section-header">
       <div class="section-number">2</div>
-      <h2>月次点検でやること</h2>
+      <h2>月次点検の内容</h2>
     </div>
-    <p>月次点検は、<span class="em-text">電気を通した状態のまま（無停電で）毎月1回</span>行う点検です。事業者の操業を止めずに実施できるのが特徴です。</p>
-    <p>電気管理技術者が現場を訪問し、目視や測定器を使って異常がないかを確認します。おもな作業内容は次のとおりです。</p>
-
     <ul class="work-list">
-      <li><strong>外観点検</strong>　キュービクルの扉・外観に破損・さびがないか確認。異臭・異音・過熱の有無もチェック</li>
-      <li><strong>計器類の確認</strong>　電圧計・電流計・電力計などの指示値が正常範囲内かを確認</li>
-      <li><strong>警報・表示ランプの確認</strong>　異常を知らせるランプや警報装置が正常に動作しているか確認</li>
-      <li><strong>負荷電流の測定</strong>　各回路に流れる電流を測定し、過負荷になっていないかチェック</li>
-      <li><strong>キュービクル周辺の確認</strong>　設備周辺に可燃物や障害物がないか、施錠が適切かを確認</li>
+      <li><strong>外観点検</strong>　破損・さび・異臭・異音・過熱がないか</li>
+      <li><strong>計器の確認</strong>　電圧・電流などが正常範囲か</li>
+      <li><strong>負荷電流の測定</strong>　過負荷になっていないか</li>
+      <li><strong>警報・表示灯の確認</strong>　正常に動作するか</li>
+      <li><strong>周辺の確認</strong>　可燃物がないか、施錠されているか</li>
     </ul>
-
-    <div class="note-box">
-      📌 月次点検は「目で見て・測って・記録する」点検です。停電は不要なため、工場や店舗の営業時間中でも実施できます。
-    </div>
   </div>
 
-  <!-- セクション3 -->
   <div class="section" id="sec3">
     <div class="section-header">
       <div class="section-number">3</div>
-      <h2>年次点検（停電点検）でやること</h2>
+      <h2>年次点検の内容</h2>
     </div>
-    <p>年次点検は、<span class="em-text">年に1回、設備を停電させて行う精密な点検</span>です。「停電点検」とも呼ばれます。電気を止めることで、通電中には測れない項目を詳しく調べられます。</p>
-    <p>年次点検の前後には停電が必要なため、工場や店舗は事前に日程を調整する必要があります。一般的に数時間〜半日程度かかります。</p>
-
     <div class="two-col">
       <div class="info-card">
-        <div class="card-icon">🔬</div>
-        <div class="card-title">精密測定</div>
+        <div class="card-title">🔬 精密測定</div>
         <ul>
-          <li>絶縁抵抗測定（電気が外に漏れていないか）</li>
-          <li>接地抵抗測定（アースが正しく機能しているか）</li>
-          <li>継電器の動作試験（異常時に自動で遮断するか）</li>
+          <li>絶縁抵抗・接地抵抗の測定</li>
+          <li>継電器の動作試験</li>
           <li>遮断器の動作確認</li>
         </ul>
       </div>
       <div class="info-card orange">
-        <div class="card-icon">🧹</div>
-        <div class="card-title">清掃・整備</div>
+        <div class="card-title">🧹 清掃・整備</div>
         <ul>
-          <li>キュービクル内部のほこり清掃</li>
-          <li>接続部の締め直し（ゆるみ防止）</li>
-          <li>開閉器・ヒューズの状態確認</li>
-          <li>冷却装置・換気口の清掃</li>
+          <li>内部・換気口の清掃</li>
+          <li>接続部の締め直し</li>
+          <li>開閉器・ヒューズの確認</li>
         </ul>
       </div>
     </div>
-
-    <div class="point-box">
-      <div class="point-icon">⚠️</div>
-      <p><strong>停電のスケジュールは早めに計画を</strong><br>
-      年次点検の停電は、生産ラインや業務に影響します。電気管理技術者と相談しながら、余裕をもって日程を決めましょう。梁井電気設備管理事務所では、お客様の操業スケジュールに合わせて柔軟に対応しています。</p>
-    </div>
+    <p>停電は数時間〜半日ほどです。操業に影響するため、日程は早めに調整しましょう。</p>
   </div>
 
-  <!-- セクション4 -->
   <div class="section" id="sec4">
     <div class="section-header">
       <div class="section-number">4</div>
-      <h2>点検は誰がやるの？法律上の義務</h2>
+      <h2>点検はだれが行う？</h2>
     </div>
-    <p>月次点検・年次点検は、<span class="em-text">「電気主任技術者」が実施・監督することが法律で定められています。</span>資格を持たない方が勝手に行うことはできません。</p>
-    <p>電気主任技術者を自社で雇っている場合はその方が担当しますが、<strong>外部委託制度</strong>を利用して電気管理技術者に委託している場合は、委託先の専門家が毎月訪問して点検を行います。</p>
-
-    <ul class="check-list">
-      <li>月次点検は毎月1回、電気管理技術者が現場を訪問して実施</li>
-      <li>年次点検は年1回、停電させて精密測定・清掃・整備を実施</li>
-      <li>点検結果は記録として保存する義務がある</li>
-      <li>異常が見つかった場合は速やかに対処・報告が必要</li>
-    </ul>
-
-    <div class="note-box">
-      📌 「点検をさぼる」と法律違反になるだけでなく、万が一事故が起きたときに責任問題になります。定期的な点検で設備の安全を守りましょう。
-    </div>
-  </div>
-
-  <!-- セクション5 まとめ -->
-  <div class="summary" id="sec5">
-    <div class="section-header">
-      <div class="section-number">5</div>
-      <h2>まとめ</h2>
-    </div>
-    <ul>
-      <li>月次点検は毎月1回・無停電で実施する「日常の健康診断」</li>
-      <li>年次点検は年1回・停電させて行う「精密検査」</li>
-      <li>どちらも電気事業法で義務づけられており、電気主任技術者が担当する</li>
-      <li>外部委託を利用すれば、専門家が定期的に訪問して点検を行ってくれる</li>
-      <li>点検を適切に行うことで、突然の停電・漏電・火災リスクを大幅に減らせる</li>
-    </ul>
+    <p>点検は<span class="em-text">電気主任技術者</span>の役割です。<a href="column_2_gaibuitaku.html">外部委託</a>の場合は、電気管理技術者が訪問して行います。点検結果は、記録として保存する義務があります。</p>
   </div>
 
   <!-- 関連コラム -->
@@ -386,11 +312,11 @@
       </a>
       <a href="column_2_gaibuitaku.html">
         <span class="rel-cat">💡 実務・費用編</span>
-        <span class="rel-title">電気主任技術者を雇わなくていい？</span>
+        <span class="rel-title">電気主任技術者の外部委託とは？</span>
       </a>
       <a href="column_4_kiken.html">
         <span class="rel-cat">🔰 入門編</span>
-        <span class="rel-title">「高圧危険」は本当に危ない？</span>
+        <span class="rel-title">「高圧危険」とは？危ない理由</span>
       </a>
     </div>
     <p class="related-all"><a href="index.html#column">コラム一覧をすべて見る →</a></p>
@@ -401,14 +327,14 @@
     <div class="author-icon">👨‍💼</div>
     <div class="author-info">
       <h4>梁井電気設備管理事務所　代表 梁井</h4>
-      <p>第二種電気主任技術者・エネルギー管理士。兵庫県姫路市を拠点に、高圧受電設備の保安管理業務を行っています。電気のことで困ったことがあれば、お気軽にご相談ください。</p>
+      <p>第二種電気主任技術者・エネルギー管理士。兵庫県姫路市を拠点に、高圧受電設備の保安管理を行っています。</p>
     </div>
   </div>
 
   <!-- CTA -->
   <div class="cta-section">
     <h3>⚡ 電気管理のことでお困りですか？</h3>
-    <p>キュービクルの点検・管理、外部委託についてのご相談はお気軽にどうぞ。<br>姫路市・加古川市・赤穂市・たつの市など兵庫県全域に対応しています。</p>
+    <p>ご相談はお気軽にどうぞ。兵庫県全域に対応しています。</p>
     <a href="index.html#contact" class="cta-btn">無料相談・お問い合わせはこちら</a>
   </div>
 
